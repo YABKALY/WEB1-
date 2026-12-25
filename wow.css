@@ -1,7 +1,9 @@
 body {
     margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
 }
-
 
 header {
     display: flex;
@@ -11,8 +13,7 @@ header {
     gap: 12px;
     padding: 18px 40px;
     background-color: #0b3d2e;
-    border-bottom: 4px solid #d9954a;  
-    font-family: "Segoe UI", Arial, sans-serif;
+    border-bottom: 4px solid #d9954a;
 }
 
 header h1 {
@@ -34,16 +35,85 @@ nav a {
     border-radius: 6px;
     transition: 0.3s;
 }
-nav a:hover,
-nav a:focus {
+
+nav a:hover, nav a:focus {
     background-color: #d9954a;
     color: #0b3d2e;
+}
+
+
+main {
+    padding: 30px 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+main a {
+    color: #0b3d2e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main a:hover {
+    text-decoration: underline;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #fff;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #0b3d2e;
+    color: white;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin: 20px 0;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+button {
+    padding: 12px;
+    background-color: #d9954a;
+    color: #0b3d2e;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #c2823a;
 }
 footer {
     background-color: #0b3d2e;
     color: #cfe0d6;
     text-align: center;
     padding: 20px;
-    font-family: "Segoe UI", Arial, sans-serif;
     font-size: 15px;
+    margin-top: 40px;
 }
